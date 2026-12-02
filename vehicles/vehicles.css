@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    padding:0px 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Header - Car rental logo */
+.car-icon{
+    width: 50px;
+    height: 50px;
+    background-image: url('./car-rental-icon.jpeg');
+    background-size: cover;
+}
+.car-rental-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.car-rental-logo p{
+    font-weight: bold;
+}
+
+/* Header - Navigation */
+ul{
+    display:flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+ul li a{
+    text-decoration:none;
+    color: black;
+}
+ul li a:hover{
+    color: red;
+}
+ul li #vehicles{
+    font-weight: bold;
+}
+
+/* Need Help Part */
+.need-help{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.call-help{
+    width: 50px;
+    height: 50px;
+    background-image: url('./call-help.jpeg');
+    background-size: cover;
+}
+.need-help #phone-number{
+    font-weight: bold;
+}
