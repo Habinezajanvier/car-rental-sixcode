@@ -3,43 +3,49 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 header{
-    padding:0px 50px;
+    padding:28px 72px;
     display: flex;
     justify-content: space-between;
+    opacity: 1;
 }
 
 /* Header - Car rental logo */
-.car-icon{
-    width: 50px;
-    height: 50px;
-    background-image: url('./car-rental-icon.jpeg');
-    background-size: cover;
-}
 .car-rental-logo{
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
+    width: 180px;
+    height: 48px;
 }
-
+.car-icon{
+    width: 48px;
+    height: 48px;
+    background-image: url('./car-rental-icon.jpeg');
+    background-size: cover;
+}
 .car-rental-logo p{
     font-weight: bold;
 }
 
-/* Header - Navigation */
-ul{
-    display:flex;
+/* Header - Navigation Menu */
+.menu{
+    width: 564px;
+    height: 30px;
+    padding: 15px 0px;
+}
+.menu ul{
+    display: flex;
     align-items: center;
+    gap: 20px;
     list-style: none;
-    gap: 30px;
 }
 ul li a{
     text-decoration:none;
     color: black;
 }
 ul li a:hover{
-    color: red;
+    color: #5937e0;;
 }
 ul li #vehicles{
     font-weight: bold;
@@ -49,14 +55,30 @@ ul li #vehicles{
 .need-help{
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 12px;
+    width: 180px;
+    height: 40px;
 }
-.call-help{
+.call-icon-help{
     width: 50px;
     height: 50px;
-    background-image: url('./call-help.jpeg');
+    background-image: url('./call-icon-help.jpeg');
     background-size: cover;
 }
+.text-container{
+    width: 116px;
+    height: 40px;
+}
+.need-help #need-help-text{
+    font-size: 16px;
+    font-weight: 400px;
+}
 .need-help #phone-number{
-    font-weight: bold;
+    font-weight:bold;
+    font-size: 16px;
+}
+
+/* main Section */
+main{
+    padding:60px 72px;
 }
