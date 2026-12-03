@@ -78,6 +78,9 @@ main{
     width: 90%;
     max-width: 1920px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* Tabs */
@@ -131,4 +134,75 @@ gap: 24px;
 }
 .minivan-icon{
     background-image: url('./tabs-icons/minivan.png');
+}
+
+/* Vehicle Container Section */
+
+.card-item{
+    background-color: #F9F9F9;
+    width: 416px;
+    height: 513px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+}
+.image-text-icons{
+    width: 368px;
+    height: 375px;
+}
+.vehicle-image{
+    width: 368px;
+    height: 240px;
+    background-image: url('./vehicle-images/sedan.jpg');
+    background-size: cover;
+}
+.text{
+    display: flex;
+    justify-content: space-between;
+    width: 368px;
+    height: 51px;
+}
+.vehicle-names #name-bold{
+    font-weight: bold;
+}
+.vehicle-price #price-bold{
+    font-weight: bold;
+    color: #5937e0;
+    text-align: end;
+}
+.icons-text{
+    display:flex;
+    gap: 8px;
+    justify-content:space-around;
+}
+.icon-text{
+    display: flex;
+    gap: 8px;
+}
+.icon-image-1{
+    width: 15px;
+    height: 15px;
+    background-image: url('./vehicles-icons/gear-shift.png');
+    background-size: cover;
+}
+.icon-image-2{
+    width: 15px;
+    height: 15px;
+    background-image: url('./vehicles-icons/g17.png');
+    background-size: cover;
+}
+.icon-image-3{
+    width: 15px;
+    height: 15px;
+    background-image: url('./vehicles-icons/g1593.png');
+    background-size: cover;
+}
+.card-button{
+    background-color: #5937e0;
+    color: white;
+    width: 368px;
+    height: 50px;
+    border-radius: 12px;
+    cursor: pointer;
 }
