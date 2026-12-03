@@ -75,3 +75,124 @@ ul li #vehicles{
 main{
     padding:60px 312px;
 }
+.tabs{
+display: flex;
+gap: 24px;
+}
+.allvehicles{
+    width: 148px;
+    height: 50px;
+    background-color: #5937e0;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.allvehicles p{
+    color: white;
+    text-align: center;
+    line-height: 50px;
+}
+.sedan{
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+background-color:#F9F9F9;
+border-radius: 50px;
+width: 148px;
+height: 50px;
+cursor: pointer;
+}
+.sedan:hover{
+    background-color: #5937e0;
+    color: white;
+}
+.sedan #sedan-icon{
+    width: 28px;
+    height: 28px;
+    background-image: url('./tabs-icons/sedan.png');
+    background-size: cover;
+}
+.cabriolet{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color:#F9F9F9;
+    border-radius: 50px;
+    width: 148px;
+    height: 50px;
+    cursor: pointer;
+}
+.cabriolet:hover{
+    background-color: #5937e0;
+    color: white;
+}
+.cabriolet #cabriolet-icon{
+    width: 28px;
+    height: 28px;
+    background-image: url('./tabs-icons/cabriolet.png');
+    background-size: cover;
+}
+.pickup{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color:#F9F9F9;
+    border-radius: 50px;
+    width: 148px;
+    height: 50px;
+    cursor: pointer;
+}
+.pickup:hover{
+    background-color: #5937e0;
+    color: white;
+}
+.pickup #pickup-icon{
+    width: 28px;
+    height: 28px;
+    background-image: url('./tabs-icons/pickup.png');
+    background-size: cover;
+}
+.suv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color:#F9F9F9;
+    border-radius: 50px;
+    width: 148px;
+    height: 50px;
+    cursor: pointer;
+}
+.suv:hover{
+    background-color: #5937e0;
+    color: white;
+}
+.suv #suv-icon{
+    width: 28px;
+    height: 28px;
+    background-image: url('./tabs-icons/suv.png');
+    background-size: cover;
+}
+.minivan{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color:#F9F9F9;
+    border-radius: 50px;
+    width: 148px;
+    height: 50px;
+    cursor: pointer;
+}
+.minivan:hover{
+    background-color: #5937e0;
+    color: white;
+}
+.minivan #minivan-icon{
+    width: 28px;
+    height: 28px;
+    background-image: url('./tabs-icons/minivan.png');
+    background-size: cover;
+}
