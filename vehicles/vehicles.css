@@ -4,12 +4,11 @@
     box-sizing: border-box;
 }
 header{
-    width: 90%;
-    max-width: 1920px;
-    margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    /*padding: min(1em,8%);*/
+    padding: 0em 5em;
 }
 
 /* Header - Car rental logo */
@@ -17,11 +16,11 @@ header{
     display: flex;
     align-items: center;
     gap: 12px;
-}
+}   
 .car-icon{
     width: 48px;
     height: 48px;
-    background-image: url('./car-rental-icon.jpeg');
+    background-image: url('./car-rental-icon.svg');
     background-size: cover;
 }
 .car-rental-logo p{
@@ -56,7 +55,7 @@ ul li #vehicles{
 .call-icon-help{
     width: 40px;
     height: 40px;
-    background-image: url('./call-icon-help.jpeg');
+    background-image: url('./call-icon.svg');
     background-size: cover;
     border-radius: 50px;
 }
@@ -75,12 +74,10 @@ ul li #vehicles{
 
 /* main Section */
 main{
-    width: 90%;
-    max-width: 1920px;
-    margin: 0 auto;
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 0em 5em;
 }
 
 /* Tabs */
@@ -137,9 +134,11 @@ gap: 24px;
 }
 
 /* Vehicle Container Section */
-/*.vehicles-container{
-    border: 1px solid red;
-}*/
+.vehicles-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+}
 .vehicle{
     background-color: #F9F9F9;
     width: 416px;
@@ -158,7 +157,7 @@ gap: 24px;
 .vehicle-image{
     width: 368px;
     height: 240px;
-    background-image: url('./vehicle-images/sedan.jpg');
+    /*background-image: url('./vehicle-images/sedan.jpg');*/
     background-size: cover;
     border-radius: 5px;
 }
