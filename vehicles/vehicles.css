@@ -137,8 +137,10 @@ gap: 24px;
 }
 
 /* Vehicle Container Section */
-
-.card-item{
+/*.vehicles-container{
+    border: 1px solid red;
+}*/
+.vehicle{
     background-color: #F9F9F9;
     width: 416px;
     height: 513px;
@@ -146,8 +148,10 @@ gap: 24px;
     flex-direction: column;
     align-items: center;
     border-radius: 20px;
+    padding: 24px;
+    gap: 40px;
 }
-.image-text-icons{
+.vehicle-info{
     width: 368px;
     height: 375px;
 }
@@ -156,49 +160,71 @@ gap: 24px;
     height: 240px;
     background-image: url('./vehicle-images/sedan.jpg');
     background-size: cover;
+    border-radius: 5px;
 }
-.text{
+.vehicle-details{
+    width: 368px;
+    height: 130px;
     display: flex;
+    flex-direction: column;
     justify-content: space-between;
+}
+.vehicle-name-price{
     width: 368px;
     height: 51px;
-}
-.vehicle-names #name-bold{
-    font-weight: bold;
-}
-.vehicle-price #price-bold{
-    font-weight: bold;
-    color: #5937e0;
-    text-align: end;
-}
-.icons-text{
-    display:flex;
-    gap: 8px;
-    justify-content:space-around;
-}
-.icon-text{
     display: flex;
-    gap: 8px;
+    justify-content: space-between;
 }
-.icon-image-1{
-    width: 15px;
-    height: 15px;
+.vehicle-name{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.vehicle-price{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.vehicle-spec{
+    width: 368px;
+    height: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+.spec-1{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.spec-2{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.spec-3{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.spec-1-icon{
+    width: 24px;
+    height: 24px;
     background-image: url('./vehicles-icons/gear-shift.png');
     background-size: cover;
 }
-.icon-image-2{
-    width: 15px;
-    height: 15px;
+.spec-2-icon{
+    width: 24px;
+    height: 24px;
     background-image: url('./vehicles-icons/g17.png');
     background-size: cover;
 }
-.icon-image-3{
-    width: 15px;
-    height: 15px;
+.spec-3-icon{
+    width: 24px;
+    height: 24px;
     background-image: url('./vehicles-icons/g1593.png');
     background-size: cover;
 }
-.card-button{
+.details-button{
     background-color: #5937e0;
     color: white;
     width: 368px;
