@@ -7,8 +7,11 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /*padding: min(1em,8%);*/
-    padding: 0em 5em;
+    padding: 30px 300px;
+    
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
 }
 
 /* Header - Car rental logo */
@@ -77,13 +80,21 @@ main{
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 0em 5em;
+    gap: 40px;
+    padding: 60px 300px;
+    
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
 }
 
 /* Tabs */
 .tabs{
 display: flex;
 gap: 24px;
+max-width: 1008px;
+width: 100%;
+margin: 0 auto;
 }
 .allvehicles{
     width: 148px;
@@ -138,6 +149,9 @@ gap: 24px;
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap: 24px;
+    width: 100%;
+    max-width: 1296px;
+    margin: 0 auto;
 }
 .vehicle{
     background-color: #F9F9F9;
@@ -157,7 +171,6 @@ gap: 24px;
 .vehicle-image{
     width: 368px;
     height: 240px;
-    /*background-image: url('./vehicle-images/sedan.jpg');*/
     background-size: cover;
     border-radius: 5px;
 }
@@ -190,17 +203,7 @@ gap: 24px;
     display: flex;
     justify-content: space-between;
 }
-.spec-1{
-    display: flex;
-    gap: 5px;
-    align-items: center;
-}
-.spec-2{
-    display: flex;
-    gap: 5px;
-    align-items: center;
-}
-.spec-3{
+.spec{
     display: flex;
     gap: 5px;
     align-items: center;
@@ -233,13 +236,10 @@ gap: 24px;
 }
 
 /* Logos section */
-.logos{
-    width: 1920px;
-    height: 294px;
-    padding: 60px 312px;
-}
 .logos-container{
-    width: 1296px;
+    width: 100%;
+    max-width: 1296px;
+    margin: 0 auto;
     height: 174px;
     border-radius: 40px;
     padding: 60px 40px;
@@ -264,9 +264,11 @@ gap: 24px;
 
 /*footer Section */
 footer{
-    width: 1920px;
+    width: 100%;
+    max-width: 1920px;
     height: 469px;
-    padding: 60px 72px;
+    margin: 0 auto;
+    padding: 60px 300px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -274,7 +276,9 @@ footer{
 }
 
 .information-container{
-    width: 1296px;
+    width: 100%;
+    max-width: 1296px;
+    margin: 0 auto;
     height: 279px;
     display: flex;
     flex-direction: column;
@@ -287,76 +291,45 @@ footer{
     display: flex;
     justify-content: space-between;
 }
-.car-log{
+.up-box{
     display: flex;
     align-items: center;
 }
-.icon-log-car{
+.up-icon{
     width: 48px;
     height: 48px;
+    background-size: cover;
 }
-.address{
-    display: flex;
-    align-items: center;
-}
-.location-icon{
-    width: 40px;
-    height: 40px;
-}
-.email{
-    display: flex;
-    align-items: center;
-}
-.email-icon{
-    width: 40px;
-    height: 40px;
-}
-.phone{
-    display: flex;
-    align-items: center;
-}
-.phone-icon{
-    width: 40px;
-    height: 40px;
-}
+
+
 .links{
     width: 1296px;
     height: 171px;
     display: flex;
     justify-content: space-between;
 }
-.social-media{
-    width: 280px;
-    height: 171px;
-}
-.useful-links{
+.down-box{
     width: 180px;
     height: 166px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+.social-icons{
+    display: flex;
+    justify-content: space-between;
+}
+.down-icon{
+    width: 24px;
+    height: 24px;
 }
 .about{
     width: 180px;
     height: 119px;
 }
-.vehicle-list{
-    width: 180px;
-    height: 166px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
 .car-list{
     width: 180px;
     height: 119px;
-}
-.app{
-    width: 180px;
-    height: 171px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
 }
 .download-store{
     width: 171.43px;
