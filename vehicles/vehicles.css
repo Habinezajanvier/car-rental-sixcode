@@ -43,7 +43,9 @@ header .logo{
     text-decoration: none;
     color: #222;
 }
-
+.nav-links a:hover{
+    color: #5937e0;
+}
 .header-contact{
     display: flex;
     align-items: center;
@@ -210,4 +212,21 @@ footer ul a{
     font-weight: bold;
     text-align: center;
     padding-top: 30px;
+}
+
+
+
+/*Media query*/
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .vehicles-hero h1 {
+        font-size: 2rem;
+    }
 }
