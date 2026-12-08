@@ -512,30 +512,12 @@ main {
     cursor: pointer;
 }
 
-.download-phones {
-    flex: 1;
-    position: relative;
-    height: 450px;
-}
-
 .download-phones img {
-    position: absolute;
-    width: 240px;
+    width: 400px;
     height: 400px;
     object-fit: contain;
 }
 
-.phone-back {
-    top: 20;
-    right: 50px;
-    z-index: 1;
-}
-
-.phone-front {
-    top: 50px;
-    left: 70px;
-    z-index: 2;
-}
 
 .enjoy-car {
     background-color: #5937E0;
@@ -833,8 +815,10 @@ footer {
     }
 
     .download-phones img {
-        width: 180px;
-        height: 340px;
+        width: 400px;
+        height: 400px;
+        object-fit: contain;
+
     }
 
     .phone-back {
@@ -986,20 +970,9 @@ footer {
     }
 
     .download-phones img {
-        width: 160px;
-        height: 300px;
-    }
-
-    .phone-back {
-        top: 20;
-        right: 50px;
-        z-index: 1;
-    }
-
-    .phone-front {
-        top: 50px;
-        left: 70px;
-        z-index: 2;
+        width: 400px;
+        height: 400px;
+        object-fit: contain;
     }
 
     /* Enjoy car */
