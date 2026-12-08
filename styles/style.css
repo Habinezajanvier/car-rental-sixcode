@@ -526,14 +526,14 @@ main {
 }
 
 .phone-back {
-    top: 20px;
-    right: 40px;
+    top: 20;
+    right: 50px;
     z-index: 1;
 }
 
 .phone-front {
     top: 50px;
-    left: 40px;
+    left: 70px;
     z-index: 2;
 }
 
@@ -838,14 +838,14 @@ footer {
     }
 
     .phone-back {
-        top: 20px;
-        right: 40px;
+        top: 20;
+        right: 50px;
         z-index: 1;
     }
 
     .phone-front {
         top: 50px;
-        left: 40px;
+        left: 70px;
         z-index: 2;
     }
 
@@ -991,14 +991,14 @@ footer {
     }
 
     .phone-back {
-        top: 20px;
-        right: 40px;
+        top: 20;
+        right: 50px;
         z-index: 1;
     }
 
     .phone-front {
         top: 50px;
-        left: 40px;
+        left: 70px;
         z-index: 2;
     }
 
