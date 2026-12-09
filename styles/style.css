@@ -13,6 +13,7 @@ body {
     min-height: 100vh;
     background-color: white;
     line-height: 1.6;
+    font-family: 'Work Sans', sans-serif;
 }
 
 header {
@@ -115,10 +116,17 @@ main {
     padding-top: 80px;
 }
 
+.welcome-text p {
+    font-size: 16px;
+}
+
 .welcome-text h2 {
-    font-size: 42px;
-    line-height: 1.3;
+    font-size: 60px;
+    line-height: 100%;
     max-width: 500px;
+    letter-spacing: 0%;
+    font-weight: bold;
+
 }
 
 .booking-section {
@@ -475,9 +483,13 @@ main {
 }
 
 .download-content h1 {
-    font-size: 32px;
+    font-size: 50px;
     color: black;
     margin-bottom: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: bold;
+
 }
 
 .download-content p {
@@ -500,30 +512,12 @@ main {
     cursor: pointer;
 }
 
-.download-phones {
-    flex: 1;
-    position: relative;
-    height: 450px;
-}
-
 .download-phones img {
-    position: absolute;
-    width: 240px;
+    width: 400px;
     height: 400px;
     object-fit: contain;
 }
 
-.phone-back {
-    top: 20px;
-    right: 40px;
-    z-index: 1;
-}
-
-.phone-front {
-    top: 50px;
-    left: 40px;
-    z-index: 2;
-}
 
 .enjoy-car {
     background-color: #5937E0;
@@ -677,9 +671,12 @@ footer {
 }
 
 .footer-about p {
-    font-size: 14px;
-    line-height: 1.5;
+    font-size: 20px;
     width: 100%;
+    font-weight: 600;
+    width: 280px;
+    height: 112px;
+    line-height: 28px;
 }
 
 .social-icons {
@@ -747,7 +744,7 @@ footer {
     text-align: center;
     padding-top: 20px;
     font-size: 13px;
-    color:rgb(180, 175, 175);
+    color: rgb(180, 175, 175);
 }
 
 @media (max-width: 992px) {
@@ -804,13 +801,36 @@ footer {
     }
 
     /* Download app */
+    .download-phones {
+        min-height: 380px;
+    }
+
     .download-app {
         width: 100%;
         gap: 20px;
     }
 
+    .download-content h1 {
+        font-size: 38px;
+    }
+
     .download-phones img {
-        width: 200px;
+        width: 400px;
+        height: 400px;
+        object-fit: contain;
+
+    }
+
+    .phone-back {
+        top: 20;
+        right: 50px;
+        z-index: 1;
+    }
+
+    .phone-front {
+        top: 50px;
+        left: 70px;
+        z-index: 2;
     }
 
     /* Footer */
@@ -925,30 +945,34 @@ footer {
     /* Download app */
     .download-app {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
         width: 100%;
+        gap: 30px;
     }
 
     .download-content {
         width: 100%;
     }
 
+    .download-content h1 {
+        font-size: 32px;
+    }
+
+    .app-buttons {
+        flex-wrap: wrap;
+    }
+
     .download-phones {
         width: 100%;
-        height: 350px;
+        max-width: 350px;
+        height: 320px;
+        position: relative;
     }
 
     .download-phones img {
-        width: 180px;
-        height: 320px;
-    }
-
-    .phone-front {
-        left: 5px;
-    }
-
-    .phone-back {
-        right: 5px;
+        width: 400px;
+        height: 400px;
+        object-fit: contain;
     }
 
     /* Enjoy car */
