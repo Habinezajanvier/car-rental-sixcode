@@ -1,0 +1,47 @@
+/*Universal Reset*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+main{
+    padding: 2rem;
+    width: 350px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgb(89,55,224);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+h1{
+    text-align: center;
+    margin-bottom: 1rem;
+}
+input,button{
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 5px;
+}
+input{
+    border: 1px solid lightgray;
+}
+button{
+    background-color: #5937e0;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    opacity: 0.9;
+}
+
