@@ -1,0 +1,9 @@
+# Local config: copy scripts/config.example.js to scripts/config.js
+scripts/config.js
+
+# Env files
+.env
+.env.*
+!.env.example
+
+.DS_Store
