@@ -663,6 +663,11 @@ tbody tr:hover {
     justify-content: center;
 }
 
+/* Invite User Modal */
+#inviteUserModal {
+    margin: auto;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
     :root {

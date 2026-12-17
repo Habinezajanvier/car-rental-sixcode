@@ -91,7 +91,7 @@
                         <h1>Users</h1>
                         <p>Staff accounts with access to this dashboard.</p>
                     </div>
-                    <button class="btn btn-primary" type="button">
+                    <button class="btn btn-primary" id="inviteUserBtn" type="button">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
                         Invite user
                     </button>
@@ -273,6 +273,13 @@
             </main>
         </div>
     </div>
-</body>
+    
+    <!--Dialog to display user invite model-->
+    <dialog id="inviteUserModal">
+        <h2>Invite New User</h2>
+        <button type="button" id="closeModalBtn">Close</button>
+    </dialog>
 
+</body>
+    <script src="../scripts/index.js"></script>
 </html>
