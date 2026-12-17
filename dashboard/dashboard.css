@@ -666,6 +666,39 @@ tbody tr:hover {
 /* Invite User Modal */
 #inviteUserModal {
     margin: auto;
+    padding: 30px;
+    width: 450px;
+    max-width: 90%;
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px #5937e0;
+}
+#inviteUserForm{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#inviteUserForm label{
+    display: block;
+    margin-bottom: 8px;
+}
+#inviteUserForm input{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+#inviteUserForm button{
+    padding: 12px;
+    background-color: #5937e0;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 /* Responsive */
