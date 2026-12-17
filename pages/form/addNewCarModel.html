@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>car-model</title>
+    <link rel = "stylesheet" href = "addNewCarModel.css">
+</head>
+
+<body>
+    <dialog id="vehicleModal">
+        <form id="vehicleForm">
+            <div class="modal-header">
+                <h3>Add New Vehicle</h3>
+                <button type="button" id="closeModalBtn" class="close-btn">&times;</button>
+            </div>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="brand">Brand *</label>
+                    <select id="brand" name="brand" required>
+                        <option value="" disabled selected>Select Brand</option>
+                        <option value="Mercedes">Mercedes</option>
+                        <option value="Porsche">Porsche</option>
+                        <option value="Toyota">Toyota</option>
+                        <option value="Maybach">Maybach</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="model">Model *</label>
+                    <input type="text" id="model" name="model" placeholder="e.g. C-Class" required>
+                </div>
+                <div class="form-group">
+                    <label for="type">Type *</label>
+                    <select id="type" name="type" required>
+                        <option value="" disabled selected>Select Type</option>
+                        <option value="Sedan">Sedan</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Sport">Sport</option>
+                        <option value="Minivan">Minivan</option>
+                        <option value="Cabriolet">Cabriolet</option>
+                        <option value="Pickup">Pickup</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="plateNumber">Plate Number *</label>
+                    <input type="text" id="plateNumber" name="plateNumber" placeholder="e.g. RAC 245 B" required>
+                </div>
+                <div class="form-group">
+                    <label for="pricePerDay">Price per day (USD) *</label>
+                    <input type="number" id="pricePerDay" name="pricePerDay" min="1" step="any" placeholder="e.g. 120"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label for="transmission">Transmission *</label>
+                    <select id="transmission" name="transmission" required>
+                        <option value="" disabled selected>Select Transmission</option>
+                        <option value="Automatic">Automatic</option>
+                        <option value="Manual">Manual</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="fuel">Fuel *</label>
+                    <select id="fuel" name="fuel" required>
+                        <option value="" disabled selected>Select Fuel</option>
+                        <option value="PB 95">PB 95</option>
+                        <option value="Diesel">Diesel</option>
+                        <option value="Electric">Electric</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location *</label>
+                    <select id="location" name="location" required>
+                        <option value="" disabled selected>Select Location</option>
+                        <option value="Kigali">Kigali</option>
+                        <option value="Musanze">Musanze</option>
+                        <option value="Huye">Huye</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="status">Status *</label>
+                    <select id="status" name="status" required>
+                        <option value="Available" selected>Available</option>
+                        <option value="Maintenance">Maintenance</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="photo">Photo (JPG or PNG, max 5 MB) *</label>
+                    <input type="file" id="photo" name="photo" accept="image/jpeg, image/png" required>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="airConditioning" name="airConditioning">
+                    <label for="airConditioning">Air conditioning</label>
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" id="cancelBtn">Cancel</button>
+                <button type="submit" class="btn-submit">Save Vehicle</button>
+            </div>
+        </form>
+    </dialog>
+</body>
+
+</html>
