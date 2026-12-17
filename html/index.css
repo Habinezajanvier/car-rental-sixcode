@@ -1,0 +1,178 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-bar {
+    display: flex;
+
+    list-style: none;
+}
+
+.hero {
+    text-align: center;
+}
+
+.Drive-extraordinary {
+    display: flex;
+    justify-content: space-around;
+}
+
+#button-image {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px auto;
+    height: auto;
+    width: 100%;
+}
+
+.counter {
+    display: flex;
+    justify-content: space-around;
+}
+
+.info-block {
+    display: flex;
+    justify-content: space-around;
+}
+
+.sub {
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-around;
+    background-color: #5937E0;
+    border-radius: 40px;
+    color: white;
+    max-width: 1296px;
+    min-height: 444px;
+    margin: 180px auto 40px;
+    /* top space for the phone */
+    padding: 0 40px;
+
+
+}
+
+#iphone-image img {
+    width: 260px;
+    height: auto;
+    margin-top: -160px;
+}
+
+.description {
+    margin-top: 100px;
+}
+
+#Review {
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+}
+
+.contacts {
+    display: flex;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.phone-analog {
+    height: 20px;
+    width: 20px;
+    border-radius: 20px;
+}
+
+#photo-play-banner {
+    height: 300px;
+    width: 300px;
+}
+
+.top {
+    display: flex;
+    justify-content: center;
+}
+
+.Questions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.how {
+    width: 1296px;
+    border: 5px solid #ADB5BD;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.can {
+    width: 1296px;
+    border: 5px solid #ADB5BD;
+    border-radius: 20px;
+}
+
+.what {
+    width: 1296px;
+    border: 5px solid #ADB5BD;
+    border-radius: 20px;
+}
+
+.does {
+    width: 1296px;
+    border: 5px solid #ADB5BD;
+    border-radius: 20px;
+}
+
+.did {
+    width: 1296px;
+    border: 5px solid #ADB5BD;
+    border-radius: 20px
+}
+
+.banner-2 {
+    display: flex;
+    justify-content: space-around;
+    background-color: #5937E0;
+    border-radius: 40px;
+    color: white;
+    width: 1296px;
+    padding: 20px;
+    margin: 10px auto;
+}
+
+#car {
+    height: auto;
+    width: 100%;
+}
+
+button {
+    padding: 5px;
+    border-radius: 7px;
+    background-color: #FF9E0C;
+    color: white;
+}
+
+.text-icons {
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+.text-5 {
+    list-style: none;
+}
+
+.text-6 {
+    list-style: none;
+}
+
+.copyright {
+    text-align: center;
+}
