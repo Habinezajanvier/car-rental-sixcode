@@ -1,454 +1,376 @@
-<!doctype html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Car Rental</title>
-  <link rel="stylesheet" href="./styles/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Car Rental</title>
+    <link rel="stylesheet" href="styles/style.css">
 </head>
 
 <body>
-  <header>
+
+    
+<header>
     <div class="header">
-      <a href="#" class="logo">
-        <img src="images/homepage/logo.png" alt="Car Rental Logo">
-        <span>Car Rental</span>
-      </a>
-      <div class="nav-link">
-        <nav>
-          <a href="#">Home</a>
-          <a href="./vehicles/vehicles.html">Vehicles</a>
-          <a href="#">Deatails</a>
-          <a href="#">About Us</a>
-          <a href="/pages/contact/contactPage.html">Contact Us</a>
-        </nav>
-      </div>
-      <div class="contact-support">
-        <img src="images/homepage/phone.png" alt="Phone">
-        <div class=" contact">
-          <p>Need help?</p>
-          <p>+996 247-1680</p>
-        </div>
-      </div>
 
-    </div>
-  </header>
-  <main>
-    <div class="welcome-home">
-      <div class="welcome-text">
-        <h2>Experience the load like never before</h2>
-        <p>Aliquam adipiscing velit semper morbi.
-          Purus non eu cursus porttitor tristique et gravida.
-          Quis nunc interdum gravida ullamcorper.</p>
-        <button class="view-car">View All Cars</button>
-      </div>
-      <div class="booking-section">
-        <form class="booking-form">
-          <h3>Book Your Car</h3>
-          <select name="pickup-location" required>
-            <option value="" disabled selected>Pickup Location</option>
-            <option value="kigali">Kigali</option>
-            <option value="musanze">Musanze</option>
-            <option value="huye">Huye</option>
-          </select>
-          <select name="return-location" required>
-            <option value="" disabled selected>Return Location</option>
-            <option value="kigali">Kigali</option>
-            <option value="musanze">Musanze</option>
-            <option value="huye">Huye</option>
-          </select>
-          <select name="car-type" required>
-            <option value="" disabled selected>Car Type</option>
-            <option value="sedan">Sedan</option>
-            <option value="suv">SUV</option>
-            <option value="van">Van</option>
-          </select>
-
-          <div class="date-input">
+        <a href="#" class="logo">
+            <img src="images/car emogi.png" alt="Car Rental Logo">
             <span>Car Rental</span>
-            <input type="date" name="rental-date" required>
-          </div>
-          <span>Return Rental</span>
-          <input type="date" name="return-date" required>
-          <button type="submit">Book Now</button>
+        </a>
 
-      </div>
+        <div class="nav-link">
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#vehicles">Vehicles</a>
+                <a href="#details">Details</a>
+                <a href="#contact">Contact Us</a>
+            </nav>
+        </div>
 
-      </form>
+        <div class="contact-support">
+            <img src="images/phone.png" alt="Phone">
+            <div class="contact">
+                <p>Need help?</p>
+                <p>+996 247-1680</p>
+            </div>
+        </div>
+
     </div>
-    </div>
-    <div class="mission-section">
-      <div>
-        <img src="images/homepage/location.png">
-        <h4>Avilability</h4>
-        <p>Diam tincidunt tincidunt erat at semper fermentum. Id ultricies quis,</p>
-      </div>
-      <div>
-        <img src="images/homepage/car.png">
-        <h4>Confort</h4>
-        <p>Gravida auctor fermentum morbi vulputate ac egestas orcietium convallis</p>
-      </div>
-      <div>
-        <img src="images/homepage/wallet_saving.png">
-        <h4>Savings</h4>
-        <p>Pretium convallis id diam sed commodo vestibulum lobortis volutpat</p>
-      </div>
-    </div>
-    <div class="advertise">
-      <div class="advertise-image">
-        <img src="images/homepage/advert_image.png" alt="Car advertisement">
-      </div>
-      <div class="advertise-content">
-        <div class="advertise-item">
-          <div class="advertise-section">
-            <button>1</button>
-            <p>Erat at semper</p>
-          </div>
-          <p class="advertise-description">
-            Non amet fermentum est in enim at sit ullamcorper.
-            Sit elementum rhoncus nullam feugiat. Risus sem fermentum.
-          </p>
-        </div>
-        <div class="advertise-item">
-          <div class="advertise-section">
-            <button>2</button>
-            <p>Urna nec vivamus risus duis arcu</p>
-          </div>
-          <p class="advertise-description">
-            Aliquam adipiscing velit semper morbi.
-            Purus non eu cursus porttitor tristique et gravida.
-            Quis nunc interdum gravida ullamcorper.
-          </p>
-        </div>
-        <div class="advertise-item">
-          <div class="advertise-section">
-            <button>3</button>
-            <p>Lobortis euismod imperdiet tempus</p>
-          </div>
-          <p class="advertise-description">
-            Viverra scelerisque mauris et nullam molestie et.
-            Augue adipiscing praesent nisl cras nunc luctus viverra nisi.
-          </p>
-        </div>
-        <div class="advertise-item">
-          <div class="advertise-section">
-            <button>4</button>
-            <p>Cras nulla aliquet nam eleifend amet et</p>
-          </div>
-          <p class="advertise-description">
-            Aliquam adipiscing velit semper morbi.
-            Purus non eu cursus porttitor tristique et gravida.
-            Quis nunc interdum gravida ullamcorper sed integer.
-            Quisque eleifend tincidunt vulputate libero.
-          </p>
-        </div>
-      </div>
-    </div>
-    <div class="car-section">
-      <div class="car-section-header ">
-        <h1>Choose the car that suits you</h1>
-        <button>View All <span><img src="images/homepage/arrow-right.png"></span></button>
-      </div>
-      <div class="car-card">
-        <img class="car-image" src="images/homepage/mercedes1.jpg" alt="Mercedes">
-        <div class="car-details">
-          <div class="car-name">
-            <h3>Mercedes</h3>
-            <p>Sedan</p>
-          </div>
-          <p class="car-price">$25 <span>per day</span></p>
-        </div>
-        <div class="car-features">
-          <div>
-            <img src="images/homepage/automatic.png" alt="">
-            <p>Automatic</p>
-          </div>
-          <div>
-            <img src="images/homepage/prack.png" alt="">
-            <p>BP95</p>
-          </div>
-          <div>
-            <img src="images/homepage/aircondition.png" alt="">
-            <p>Air condition</p>
-          </div>
-        </div>
-        <button class="details-button">View Details</button>
-      </div>
-      <div class="car-card">
-        <img class="car-image" src="images/homepage/mercedes2.jpg" alt="Mercedes">
-        <div class="car-details">
-          <div class="car-name">
-            <h3>Mercedes</h3>
-            <p>Sedan</p>
-          </div>
-          <p class="car-price">$25 <span>per day</span></p>
-        </div>
-        <div class="car-features">
-          <div>
-            <img src="images/homepage/automatic.png" alt="">
-            <p>Automatic</p>
-          </div>
-          <div>
-            <img src="images/homepage/prack.png" alt="">
-            <p>BP95</p>
-          </div>
-          <div>
-            <img src="images/homepage/aircondition.png" alt="">
-            <p>Air condition</p>
-          </div>
-        </div>
-        <button class="details-button">View Details</button>
-      </div>
-      <div class="car-card">
-        <img class="car-image" src="images/homepage/mercedes3.jpg" alt="Mercedes">
-        <div class="car-details">
-          <div class="car-name">
-            <h3>Mercedes</h3>
-            <p>Sedan</p>
-          </div>
-          <p class="car-price">$25 <span>per day</span></p>
-        </div>
-        <div class="car-features">
-          <div>
-            <img src="images/homepage/automatic.png" alt="">
-            <p>Automatic</p>
-          </div>
-          <div>
-            <img src="images/homepage/prack.png" alt="">
-            <p>BP95</p>
-          </div>
-          <div>
-            <img src="images/homepage/aircondition.png" alt="">
-            <p>Air condition</p>
-          </div>
-        </div>
-        <button class="details-button">View Details</button>
-      </div>
-      <div class="car-card">
-        <img class="car-image" src="images/homepage/porsche.jpg" alt="Mercedes">
-        <div class="car-details">
-          <div class="car-name">
-            <h3>Porsche</h3>
-            <p>Sedan</p>
-          </div>
-          <p class="car-price">$25 <span>per day</span></p>
-        </div>
-        <div class="car-features">
-          <div>
-            <img src="images/homepage/automatic.png" alt="">
-            <p>Automatic</p>
-          </div>
-          <div>
-            <img src="images/homepage/prack.png" alt="">
-            <p>BP95</p>
-          </div>
-          <div>
-            <img src="images/homepage/aircondition.png" alt="">
-            <p>Air condition</p>
-          </div>
-        </div>
-        <button class="details-button">View Details</button>
-      </div>
-      <div class="car-card">
-        <img class="car-image" src="images/homepage/toyota.jpg" alt="Mercedes">
-        <div class="car-details">
-          <div class="car-name">
-            <h3>Toyota</h3>
-            <p>Sedan</p>
-          </div>
-          <p class="car-price">$25 <span>per day</span></p>
-        </div>
-        <div class="car-features">
-          <div>
-            <img src="images/homepage/automatic.png" alt="">
-            <p>Automatic</p>
-          </div>
-          <div>
-            <img src="images/homepage/prack.png" alt="">
-            <p>BP95</p>
-          </div>
-          <div>
-            <img src="images/homepage/aircondition.png" alt="">
-            <p>Air condition</p>
-          </div>
-        </div>
-        <button class="details-button">View Details</button>
-      </div>
-      <div class="car-card">
-        <img class="car-image" src="images/homepage/porsche2.jpg" alt="Mercedes">
-        <div class="car-details">
-          <div class="car-name">
-            <h3>Porsche</h3>
-            <p>Sedan</p>
-          </div>
-          <p class="car-price">$25 <span>per day</span></p>
-        </div>
-        <div class="car-features">
-          <div>
-            <img src="images/homepage/automatic.png" alt="">
-            <p>Automatic</p>
-          </div>
-          <div>
-            <img src="images/homepage/prack.png" alt="">
-            <p>BP95</p>
-          </div>
-          <div>
-            <img src="images/homepage/aircondition.png" alt="">
-            <p>Air condition</p>
-          </div>
-        </div>
-        <button class="details-button">View Details</button>
-      </div>
-    </div>
-    <div class="factnumber-section">
-      <h1>Facts in numbers</h1>
-      <p class="fact-description">
-        Amet cras hac orci lacus. Faucibus ipsum arcu lectus nibh
-        sapien bibendum ullamcorper in. Diam tincidunt tincidunt erat
-        at semper fermentum
-      </p>
-      <div class="numbers-container">
-        <div class="number-content">
-          <div class="number-conte-image">
-            <img src="images/homepage/car-fact.png">
-          </div>
-          <div class="number-text">
-            <p>540+</p>
-            <p>cars</p>
-          </div>
-        </div>
-        <div class="number-content">
-          <div class="number-conte-image">
-            <img src="images/homepage/love 1.png">
-          </div>
-          <div class="number-text">
-            <p>20K+</p>
-            <p>customers</p>
-          </div>
-        </div>
-        <div class="number-content">
-          <div class="number-conte-image">
-            <img src="images/homepage/Group.png">
-          </div>
-          <div class="number-text">
-            <p>25+</p>
-            <p>years</p>
-          </div>
-        </div>
-        <div class="number-content">
-          <div class="number-conte-image">
-            <img src="images/homepage/speedometer 1.png">
-          </div>
-          <div class="number-text">
-            <p>20m+</p>
-            <p>miles</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="download-app">
-      <div class="download-content">
-        <h1>Download <br> mobile app</h1>
-        <p>
-          Imperdiet ut tristique viverra nunc.
-          Ultrices orci vel auctor cursus turpis nibh placerat massa.
-          Fermentum urna ut at et in. Turpis aliquet cras hendrerit enim
-          condimentum. Condimentum interdum risus bibendum urna.
-        </p>
-        <div class="app-buttons">
-          <img src="images/homepage/App Store1.png" alt="Download on App Store">
-          <img src="images/homepage/Google Play.png" alt="Get it on Google Play">
-        </div>
-      </div>
-      <div class="download-phones">
-        <img class="phone-back" src="images/homepage/download_app.jpeg" alt="Mobile app preview">
-      </div>
-    </div>
-    <div class="enjoy-car">
-      <div class="enjoy-content">
-        <h1>Enjoy every mile with adorable companionship.</h1>
-        <p>
-          Amet cras hac orci lacus. Faucibus ipsum arcu
-          lectus nibh sapien bibendum ullamcorper in.
-          Diam tincidunt tincidunt erat
-        </p>
-        <div class="search">
-          <input type="text" placeholder="City">
-          <button>Search</button>
-        </div>
-      </div>
-    </div>
-  </main>
-  <footer>
+</header>
+
+    <main>
+
+    
+        <section class="car-detail" id="details">
+
+            <div class="car-left">
+                <h1>BMW</h1>
+                <p class="car-price">$25 <span>/ day</span></p>
+                <img src="images/BMW.jfif" alt="BMW Car">
+
+                <div class="car-part">
+                    <img src="images/bmw1.png" alt="BMW image">
+                    <img src="images/bmw2.png" alt="BMW image">
+                    <img src="images/bmw3.png" alt="BMW image">
+                </div>
+            </div>
+
+            <div class="car-right">
+                <h2>Technical Specification</h2>
+
+                <div class="specifications">
+
+                    <div class="specification-card">
+                        <img src="images/car emogi.png" alt="Gear Box">
+                        <h3>Gear Box</h3>
+                        <p>Automat</p>
+                    </div>
+
+                    <div class="specification-card">
+                        <img src="images/feul.jfif" alt="Fuel">
+                        <h3>Fuel</h3>
+                        <p>Petrol</p>
+                    </div>
+
+                    <div class="specification-card">
+                        <img src="images/doors.jfif" alt="Doors">
+                        <h3>Doors</h3>
+                        <p>2</p>
+                    </div>
+
+                    <div class="specification-card">
+                        <img src="images/air condition.jfif" alt="Air Conditioner">
+                        <h3>Air Conditioner</h3>
+                        <p>Yes</p>
+                    </div>
+
+                    <div class="specification-card">
+                        <img src="images/seat.png" alt="Seats">
+                        <h3>Seats</h3>
+                        <p>5</p>
+                    </div>
+
+                    <div class="specification-card">
+                        <img src="images/distance.png" alt="Distance">
+                        <h3>Distance</h3>
+                        <p>500</p>
+                    </div>
+
+                </div>
+
+                <button class="rent-button">Rent a Car</button>
+
+                <div class="car-equipment">
+                    <h2>Car Equipment</h2>
+
+                    <div class="equipment-list">
+                        <div>
+                            <p>ABS</p>
+                            <p>Air Bags</p>
+                            <p>Cruise Control</p>
+                        </div>
+
+                        <div>
+                            <p>ABS</p>
+                            <p>Air Bags</p>
+                            <p>Air Conditioner</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+     
+        <section class="other-car">
+            <h2>Other Cars</h2>
+            <a href="#vehicles">View All</a>
+        </section>
+
+        
+        <section class="car-grid" id="vehicles">
+
+            
+            <div class="car-card">
+                <img src="images/benz.jfif" alt="Mercedes">
+
+                <div class="car-info">
+                    <div>
+                        <h3>Mercedes</h3>
+                        <p>Sport</p>
+                    </div>
+                    <div class="price">
+                        <h3>$50</h3>
+                        <p>per day</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <span>Automat</span>
+                    <span>PB 95</span>
+                    <span>Air Conditioner</span>
+                </div>
+
+                <button>View Details</button>
+            </div>
+
+            
+            <div class="car-card">
+                <img src="images/benz1.jfif" alt="Mercedes">
+
+                <div class="car-info">
+                    <div>
+                        <h3>Mercedes</h3>
+                        <p>Sedan</p>
+                    </div>
+                    <div class="price">
+                        <h3>$45</h3>
+                        <p>per day</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <span>Automat</span>
+                    <span>PB 95</span>
+                    <span>Conditioner</span>
+                </div>
+
+                <button>View Details</button>
+            </div>
+
+        
+            <div class="car-card">
+                <img src="images/benz2.jfif" alt="Mercedes">
+
+                <div class="car-info">
+                    <div>
+                        <h3>Mercedes</h3>
+                        <p>Sedan</p>
+                    </div>
+                    <div class="price">
+                        <h3>$25</h3>
+                        <p>per day</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <span>Automat</span>
+                    <span>PB 95</span>
+                    <span>Air Conditioner</span>
+                </div>
+
+                <button>View Details</button>
+            </div>
+
+            
+            <div class="car-card">
+                <img src="images/porche1.jfif" alt="Porsche">
+
+                <div class="car-info">
+                    <div>
+                        <h3>Porsche</h3>
+                        <p>SUV</p>
+                    </div>
+                    <div class="price">
+                        <h3>$40</h3>
+                        <p>per day</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <span>Automat</span>
+                    <span>PB 95</span>
+                    <span>Air Conditioner</span>
+                </div>
+
+                <button>View Details</button>
+            </div>
+
+            
+            <div class="car-card">
+                <img src="images/toyota.jfif" alt="Toyota">
+
+                <div class="car-info">
+                    <div>
+                        <h3>Toyota</h3>
+                        <p>Sedan</p>
+                    </div>
+                    <div class="price">
+                        <h3>$35</h3>
+                        <p>per day</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <span>Automat</span>
+                    <span>PB 95</span>
+                    <span>Air Conditioner</span>
+                </div>
+
+                <button>View Details</button>
+            </div>
+
+        
+            <div class="car-card">
+                <img src="images/porche2.jfif" alt="Porsche">
+
+                <div class="car-info">
+                    <div>
+                        <h3>Porsche</h3>
+                        <p>SUV</p>
+                    </div>
+                    <div class="price">
+                        <h3>$50</h3>
+                        <p>per day</p>
+                    </div>
+                </div>
+
+                <div class="features">
+                    <span>Automat</span>
+                    <span>PB 95</span>
+                    <span>Air Conditioner</span>
+                </div>
+
+                <button>View Details</button>
+            </div>
+
+        </section>
+
+    </main>
+<footer class="footer">
+
     <div class="footer-top">
-      <div class="footer-logo">
-        <img src="images/homepage/Vector-car.png">
-        <p>Car Rental</p>
-      </div>
-      <div class="footer-contact">
-        <div class="footer-icon"><img src="images/homepage/map-pin.png"></div>
-        <div>
-          <p>Address</p>
-          <p>Oxford Ave. Cary, NC 27511</p>
+
+        <div class="footer-logo">
+            <img src="images/Vector-car.png" alt="Car Rental">
+            <p>Car Rental</p>
         </div>
-      </div>
-      <div class="footer-contact">
-        <div class="footer-icon"><img src="images/homepage/mail (1).png"></div>
-        <div>
-          <p>Email</p>
-          <p>nwiger@yahoo.com</p>
+
+        <div class="footer-contact">
+            <div class="footer-icon">
+                <img src="images/map.jfif" alt="Address">
+            </div>
+            <div>
+                <p>Address</p>
+                <p>Oxford Ave. 27511</p>
+            </div>
         </div>
-      </div>
-      <div class="footer-contact">
-        <div class="footer-icon"><img src="images/homepage/Vector (1).png"></div>
-        <div>
-          <p>Phone</p>
-          <p>+537 547-6401</p>
+
+        <div class="footer-contact">
+            <div class="footer-icon">
+                <img src="images/email.png" alt="Email">
+            </div>
+            <div>
+                <p>Email</p>
+                <p>angel@yahoo.com</p>
+            </div>
         </div>
-      </div>
+
+        <div class="footer-contact">
+            <div class="footer-icon">
+                <img src="images/phone_icon.png" alt="Phone">
+            </div>
+            <div>
+                <p>Phone</p>
+                <p>+537 547-6401</p>
+            </div>
+        </div>
 
     </div>
+
     <div class="footer-main">
-      <div class="footer-about">
-        <p>
-          Faucibus faucibus pellentesque dictum turpis.
-          Id pellentesque turpis massa a id iaculis lorem tur
-        </p>
-        <div class="social-icons">
-          <div class="icons"><img src="images/homepage/facebook.png"></div>
-          <div class="icons"><img src="images/homepage/ig.png"></div>
-          <div class="icons"><img src="images/homepage/twitter.png"></div>
-          <div class="icons"><img src="images/homepage/yootube.png"></div>
+
+        <div class="footer-about">
+            <p>
+                Faucibus faucibus pellentesque dictum turpis.
+                Id pellentesque turpis massa a id iaculis lorem.
+            </p>
+
+            <div class="social-icons">
+                <div class="icons"><img src="images/facebook.png" alt="Facebook"></div>
+                <div class="icons"><img src="images/instagram.png" alt="Instagram"></div>
+                <div class="icons"><img src="images/twitter.png" alt="Twitter"></div>
+                <div class="icons"><img src="images/yootube.jfif" alt="YouTube"></div>
+            </div>
         </div>
-      </div>
 
-      <div class="footer-links">
-        <h3>Useful links</h3>
-        <a href="#">About Us</a>
-        <a href="#">Contact Us</a>
-        <a href="#">Gallery</a>
-        <a href="#">Blogs</a>
-        <a href="#">F.A.Q</a>
-      </div>
-      <div class="footer-links">
-        <h3>Vehicles</h3>
-        <a href="#">Sedan</a>
-        <a href="#">Cabriolet</a>
-        <a href="#">Pickup</a>
-        <a href="#">Minivan</a>
-        <a href="#">SUV</a>
-      </div>
-      <div class="footer-download">
-        <h3>Download App</h3>
-        <img src="images/homepage/App Store1.png">
-        <img src="images/homepage/Google Play.png">
-      </div>
+        <div class="footer-links">
+            <h3>Useful links</h3>
+            <a href="#">About us</a>
+            <a href="#">Contact us</a>
+            <a href="#">Gallery</a>
+            <a href="#">Blog</a>
+            <a href="#">F.A.Q</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Vehicles</h3>
+            <a href="#">Sedan</a>
+            <a href="#">Cabriolet</a>
+            <a href="#">Pickup</a>
+            <a href="#">Minivan</a>
+            <a href="#">SUV</a>
+        </div>
+
+        <div class="footer-download">
+            <h3>Download App</h3>
+            <img src="images/App Store1.png" alt="App Store">
+            <img src="images/Google Play.png" alt="Google Play">
+        </div>
+
     </div>
+
     <div class="footer-bottom">
-      <p>© Copyright Car Rental 2024. Design by Figma.guru</p>
+        <p>© Copyright Car Rental 2024. Design by Figma.guru</p>
     </div>
-  </footer>
-</body>
 
+
+
+
+<script src="scripts/index.js"></script>
+
+</body>
 </html>
