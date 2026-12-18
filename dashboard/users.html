@@ -296,6 +296,28 @@
             </button>
         </form>
     </dialog>
-<script src="../scripts/index.js"></script>
+    <!--Script to Manipulate our user invite modul-->
+    <script>
+        const inviteUserBtn = document.getElementById("inviteUserBtn");
+        const inviteUserModal = document.getElementById("inviteUserModal");
+        const closeModalBtn = document.getElementById("closeModalBtn")
+        inviteUserBtn.addEventListener("click", () => {
+        inviteUserModal.showModal();
+        });
+        closeModalBtn.addEventListener("click", () => {
+        inviteUserModal.close();
+        });
+        closeModalBtn.addEventListener("mouseover",()=>{
+            closeModalBtn.style.background="tomato";
+        });
+        closeModalBtn.addEventListener("mouseout",()=>{
+            closeModalBtn.style.background="lightgray";
+        });
+        
+        const inviteUserForm=document.getElementById("inviteUserForm");
+        inviteUserForm.addEventListener("submit",(event)=>{
+            event.preventDefault();
+        });        
+    </script>
 </body>
 </html>
